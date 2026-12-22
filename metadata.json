@@ -1,0 +1,19 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "reaperg0d"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "macOS Golden Gate Liquid Glass top-bar widget to keep your screen awake on demand",
+    "EnabledByDefault": true,
+    "Icon": "preferences-desktop-screensaver",
+    "Id": "com.reaperg0d.keepawake",
+    "License": "GPL-3.0-or-later",
+    "Name": "Keep Awake",
+    "Version": "1.0.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.6"
+}

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+
+  <group name="General">
+    <entry name="clickBehavior" type="String">
+      <label>Action on left-clicking the top-bar icon (menu or toggle)</label>
+      <default>menu</default>
+    </entry>
+    <entry name="defaultDurationMinutes" type="Int">
+      <label>Default duration in minutes when toggling directly (0 = Indefinitely)</label>
+      <default>0</default>
+    </entry>
+    <entry name="iconStyle" type="String">
+      <label>Menu bar icon style (coffee, eye, or sun)</label>
+      <default>coffee</default>
+    </entry>
+    <entry name="showTimerInPanel" type="Bool">
+      <label>Show compact countdown timer next to the top-bar icon</label>
+      <default>true</default>
+    </entry>
+    <entry name="highlightActiveIcon" type="Bool">
+      <label>Show warm amber indicator dot when Keep Awake is active</label>
+      <default>true</default>
+    </entry>
+    <entry name="glassAppearance" type="String">
+      <label>Popover surface theme (auto, dark, light, or plasma)</label>
+      <default>auto</default>
+    </entry>
+    <entry name="panelPaddingLeft" type="Int">
+      <label>Outer spacing before widget in pixels</label>
+      <default>2</default>
+    </entry>
+    <entry name="panelPaddingRight" type="Int">
+      <label>Outer spacing after widget in pixels</label>
+      <default>2</default>
+    </entry>
+  </group>
+</kcfg>
